@@ -1,6 +1,7 @@
 // src/App.jsx
 import Experiencia from "./components/Experiencia";
 import Educacion from "./components/Educacion";
+import StackTecnologias from "./components/StackTecnologias";
 
 function App() {
   return (
@@ -8,6 +9,7 @@ function App() {
       <h1>Mi Currículum</h1>
       <Experiencia />
       <Educacion />
+      <StackTecnologias />
     </main>
   );
 }
