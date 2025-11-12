@@ -1,16 +1,96 @@
-# React + Vite
+# 📘 cv-react-pablo-06
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 🧠 Descripción del proyecto
+Este proyecto corresponde a la actividad **GA1-220501096-03-AA1-EV06**:  
+**“Construcción de Componentes dinámicos en React – Renderizado condicional y renderizado de listas.”**
 
-Currently, two official plugins are available:
+El objetivo es crear una interfaz de currículum (CV) dinámica utilizando **React con Vite**, aplicando:
+- Renderizado condicional (`if`, operadores ternarios).
+- Renderizado de listas (`map()`).
+- Buenas prácticas de componentes funcionales y control de versiones con Git.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Cada sección del CV (Experiencia, Educación y Stack de Tecnologías) se genera dinámicamente desde arreglos de datos en JavaScript.
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ⚙️ Tecnologías utilizadas
+- ⚛️ **React + Vite**  
+- 💻 **JavaScript (ES6+)**  
+- 🎨 **CSS (estilos en línea)**  
+- 🧾 **Git y GitHub**
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 📂 Estructura del proyecto
+
+cv-react-pablo-06/
+├── src/
+│ ├── components/
+│ │ ├── Experiencia.jsx
+│ │ ├── Educacion.jsx
+│ │ └── StackTecnologias.jsx
+│ ├── App.jsx
+│ └── main.jsx
+├── package.json
+└── README.md
+
+
+## 🚀 Instrucciones para ejecutar el proyecto
+
+1. **Clonar el repositorio desde GitHub**
+   ```bash
+   git clone https://github.com/tu-usuario/cv-react-pablo-06.git
+   cd cv-react-pablo-06
+Instalar dependencias
+
+bash
+Copiar código
+npm install
+Ejecutar en modo desarrollo
+
+bash
+Copiar código
+npm run dev
+Abrir en el navegador
+👉 http://localhost:5173
+
+🧩 Descripción de los componentes
+🧱 Experiencia.jsx
+Contiene un arreglo de objetos con 10 cargos laborales o proyectos.
+Cada uno muestra cargo, empresa, año y una breve descripción.
+
+🎓 Educacion.jsx
+Lista de formación académica, cursos y talleres.
+Usa .map() para renderizar dinámicamente cada elemento.
+
+⚙️ StackTecnologias.jsx
+Renderiza una lista de tecnologías dominadas.
+Cada etiqueta cambia de color según su tipo:
+
+🟩 Frontend → verde
+
+🟦 Backend → azul
+
+🟧 Herramienta → naranja
+
+📸 Captura del resultado final
+![alt text](image.png)
+![alt text](image-1.png)
+
+
+
+🧾 Autor
+👤 Pablo Fuenmayor
+📘 Programa: Tecnólogo en Administración de Empresas
+🏫 SENA – 2025
+📅 Proyecto elaborado como práctica de React (Renderizado condicional y de listas)
+
+🪄 Commits esperados
+feat: componente Experiencia dinamico con 10 cargos definidos
+
+feat: componente Educacion dinamico con formación complementaria
+
+feat: componente StackTecnologias dinamico y con renderizado condicional
+
+docs: actualización del README con instrucciones y captura del resultado
+
